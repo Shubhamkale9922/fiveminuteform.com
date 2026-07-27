@@ -1,0 +1,199 @@
+/* ============================================================
+   fiveminuteform.in — Admin Panel Styles
+   ============================================================ */
+
+.admin-layout {
+  display: grid;
+  grid-template-columns: 240px 1fr;
+  min-height: 100vh;
+}
+
+.admin-sidebar {
+  background: #080D1C;
+  border-right: 1px solid rgba(255,255,255,0.06);
+  position: fixed;
+  left: 0; top: 0; bottom: 0;
+  width: 240px;
+  overflow-y: auto;
+  z-index: 100;
+  padding: 0 0 2rem;
+}
+
+.admin-sidebar-header {
+  padding: 1.25rem 1.25rem;
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  margin-bottom: 1rem;
+}
+.admin-sidebar-brand {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 800;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.admin-sidebar-brand-icon {
+  width: 30px; height: 30px;
+  background: linear-gradient(135deg, #6C63FF, #FF6B35);
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  color: #fff;
+}
+.admin-role-badge {
+  font-size: 0.65rem;
+  background: rgba(108,99,255,0.2);
+  color: #8B85FF;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 0.25rem;
+}
+
+.admin-nav-section { margin-bottom: 1.5rem; padding: 0 0.75rem; }
+.admin-nav-title {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  color: #475569;
+  padding: 0 0.5rem;
+  margin-bottom: 0.4rem;
+}
+.admin-nav-link {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  padding: 0.6rem 0.75rem;
+  border-radius: 8px;
+  color: #94A3B8;
+  font-size: 0.875rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  margin-bottom: 0.15rem;
+}
+.admin-nav-link:hover { background: rgba(108,99,255,0.1); color: #C4C0FF; }
+.admin-nav-link.active { background: rgba(108,99,255,0.2); color: #8B85FF; font-weight: 600; }
+.admin-nav-link i { width: 16px; text-align: center; font-size: 0.85rem; }
+.admin-nav-badge {
+  margin-left: auto;
+  background: #EF4444;
+  color: #fff;
+  font-size: 0.65rem;
+  padding: 0.1rem 0.4rem;
+  border-radius: 9999px;
+  font-weight: 700;
+}
+
+.admin-main {
+  margin-left: 240px;
+  min-height: 100vh;
+  background: #060B18;
+}
+
+.admin-topbar {
+  position: sticky;
+  top: 0;
+  background: rgba(6,11,24,0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(255,255,255,0.06);
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  z-index: 50;
+}
+.admin-topbar-title { font-size: 1rem; font-weight: 700; }
+.admin-topbar-actions { display: flex; align-items: center; gap: 1rem; }
+.admin-topbar-avatar {
+  width: 36px; height: 36px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #6C63FF, #FF6B35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-content { padding: 1.5rem; }
+
+/* Revenue Card */
+.revenue-card {
+  background: linear-gradient(135deg, rgba(108,99,255,0.2), rgba(255,107,53,0.1));
+  border: 1px solid rgba(108,99,255,0.3);
+}
+
+/* Quick Action Buttons */
+.quick-actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+.quick-action {
+  background: rgba(255,255,255,0.04);
+  border: 1px solid rgba(255,255,255,0.08);
+  border-radius: 12px;
+  padding: 1.25rem 1rem;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-decoration: none;
+  color: #E2E8F0;
+}
+.quick-action:hover {
+  background: rgba(108,99,255,0.15);
+  border-color: rgba(108,99,255,0.3);
+  transform: translateY(-2px);
+}
+.quick-action i { font-size: 1.5rem; margin-bottom: 0.6rem; display: block; color: #8B85FF; }
+.quick-action span { font-size: 0.82rem; font-weight: 600; }
+
+/* Admin Form Styles */
+.admin-form-section {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 16px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+}
+.admin-form-section h3 {
+  font-size: 0.9rem;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+  color: #8B85FF;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+/* Chart Container */
+.chart-container {
+  background: rgba(255,255,255,0.03);
+  border: 1px solid rgba(255,255,255,0.07);
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+.chart-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1rem;
+}
+.chart-title { font-size: 0.9rem; font-weight: 700; }
+
+/* Responsive Admin */
+@media (max-width: 1024px) {
+  .admin-sidebar { display: none; }
+  .admin-main { margin-left: 0; }
+}
+
+/* Worker Panel (reuse admin styles with teal accent) */
+.worker-layout { --color-primary: #00D4AA; --color-primary-l: #2DD4BF; }

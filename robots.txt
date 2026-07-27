@@ -1,0 +1,12 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /worker/
+Disallow: /api/
+Disallow: /cron/
+Disallow: /includes/
+Disallow: /database/
+Disallow: /uploads/
+Disallow: /otp_dev_log.txt
+
+Sitemap: http://localhost/fiveminuteform/sitemap.xml
